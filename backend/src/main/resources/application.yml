@@ -1,0 +1,51 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: calibo-pulse-backend
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/calibo_pulse?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Kolkata}
+    username: ${DB_USER:root}
+    password: ${DB_PASSWORD:root}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: false
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+
+app:
+  jwt:
+    # Override via JWT_SECRET env var in production (minimum 32 bytes Base64 or plain ASCII)
+    secret: ${JWT_SECRET:CaliboPulseDemoSecretKeyForLocalDevelopmentOnlyMustBeLongEnough2026!}
+    access-expiration-ms: ${JWT_ACCESS_EXP_MS:3600000}       # 1 hour
+    refresh-expiration-ms: ${JWT_REFRESH_EXP_MS:604800000}   # 7 days
+  google:
+    # Set GOOGLE_CLIENT_ID to your Google Cloud OAuth 2.0 Web Client ID to enable real Google Sign-In
+    client-id: ${GOOGLE_CLIENT_ID:}
+  admin:
+    registration-code: ${ADMIN_REGISTRATION_CODE:CALIBO-ADMIN-2026}
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:5173,http://localhost:3000}
+  seed:
+    enabled: ${SEED_ENABLED:true}
+  uploads:
+    dir: ${UPLOAD_DIR:./uploads}
+  scheduler:
+    reminder-cron: ${REMINDER_CRON:0 0 9 * * MON-FRI}
+    risk-scan-cron: ${RISK_SCAN_CRON:0 0 17 * * MON-FRI}
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: method

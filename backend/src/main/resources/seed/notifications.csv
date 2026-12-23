@@ -1,0 +1,11 @@
+notification_id,recipient_id,recipient_role,notification_type,message,created_at,read_status,related_leave_application_id
+NOT001,LRN003,Learner,Leave Approved,Your leave request for 05-Nov-2026 has been approved.,2026-11-03 10:15,Unread,LEV001
+NOT002,LRN005,Learner,Leave Approved,Your leave request for 10-Nov-2026 to 11-Nov-2026 has been approved.,2026-11-08 14:30,Read,LEV002
+NOT003,LRN010,Learner,Leave Application Pending,Your leave request is awaiting trainer review.,2026-11-11 09:00,Unread,LEV003
+NOT004,LRN016,Learner,Leave Rejected,Your leave request was rejected. Please check the remarks.,2026-11-04 16:20,Read,LEV004
+NOT005,LRN020,Learner,Leave Approved,Your leave request for 04-Nov-2026 has been approved.,2026-11-02 11:45,Read,LEV005
+NOT006,TRN001,Trainer,Attendance Reminder,Please submit today's attendance for AI Academy Batch-1.,2026-11-12 09:00,Unread,
+NOT007,TRN002,Trainer,Attendance Reminder,Please submit today's attendance for Python Full Stack Batch-1.,2026-11-12 09:00,Unread,
+NOT008,LRN005,Learner,Low Attendance Alert,Your attendance is approaching the 75% minimum. Please attend upcoming sessions.,2026-11-12 17:00,Unread,
+NOT009,LRN011,Learner,Low Attendance Alert,Your attendance is below the 75% minimum. Please contact your trainer.,2026-11-12 17:05,Unread,
+NOT010,ADM001,Admin,Attendance Risk Summary,There are learners requiring attendance follow-up across active batches.,2026-11-12 17:10,Unread,

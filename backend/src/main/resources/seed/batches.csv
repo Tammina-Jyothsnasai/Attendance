@@ -1,0 +1,5 @@
+batch_id,batch_name,course_name,start_date,end_date,assigned_trainer_id,batch_status
+BAT001,AI Academy Batch-1,Generative AI,2026-10-01,2027-02-28,TRN001,Active
+BAT002,Python Full Stack Batch-1,Python Full Stack,2026-10-05,2027-03-15,TRN002,Active
+BAT003,Data Analytics Batch-1,Data Analytics,2026-10-12,2027-03-20,TRN003,Active
+BAT004,Java Full Stack Batch-1,Java Full Stack,2026-10-15,2027-03-25,TRN004,Active

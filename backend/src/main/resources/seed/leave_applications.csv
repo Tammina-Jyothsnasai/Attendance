@@ -1,0 +1,8 @@
+leave_application_id,learner_id,batch_id,leave_type,from_date,to_date,reason,leave_status,reviewed_by_trainer_id,reviewer_remarks,submission_date
+LEV001,LRN003,BAT001,Full Day,2026-11-05,2026-11-05,Family function,Approved,TRN001,Approved for one day.,2026-11-03
+LEV002,LRN005,BAT001,Full Day,2026-11-10,2026-11-11,Personal work,Approved,TRN001,Approved. Attendance updated.,2026-11-08
+LEV003,LRN010,BAT002,Full Day,2026-11-12,2026-11-12,Medical appointment,Pending,,Awaiting review.,2026-11-11
+LEV004,LRN016,BAT003,Half Day,2026-11-06,2026-11-06,Personal reason,Rejected,TRN003,Insufficient details; please contact trainer.,2026-11-04
+LEV005,LRN020,BAT004,Full Day,2026-11-04,2026-11-04,Family function,Approved,TRN004,Approved.,2026-11-02
+LEV006,LRN022,BAT004,Full Day,2026-11-13,2026-11-13,Personal work,Pending,,Awaiting review.,2026-11-12
+LEV007,LRN008,BAT002,Full Day,2026-11-03,2026-11-03,Travel,Cancelled,,Cancelled by learner.,2026-11-02

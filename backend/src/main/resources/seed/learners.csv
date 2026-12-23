@@ -1,0 +1,49 @@
+learner_id,full_name,email,mobile_number,batch_id,course_name,joining_date,account_status
+LRN001,Aarav Reddy,aarav.reddy@calibo.com,+91-9000000001,BAT001,Generative AI,2026-10-20,Active
+LRN002,Priya Sharma,priya.sharma@calibo.com,+91-9000000002,BAT001,Generative AI,2026-10-20,Active
+LRN003,Rahul Verma,rahul.verma@calibo.com,+91-9000000003,BAT001,Generative AI,2026-10-20,Active
+LRN004,Sneha Patel,sneha.patel@calibo.com,+91-9000000004,BAT001,Generative AI,2026-10-20,Active
+LRN005,David Joseph,david.joseph@calibo.com,+91-9000000005,BAT001,Generative AI,2026-10-20,Active
+LRN006,Kavya Rao,kavya.rao@calibo.com,+91-9000000006,BAT001,Generative AI,2026-10-20,Active
+LRN007,Manoj Kumar,manoj.kumar@calibo.com,+91-9000000007,BAT002,Python Full Stack,2026-10-20,Active
+LRN008,Ananya Singh,ananya.singh@calibo.com,+91-9000000008,BAT002,Python Full Stack,2026-10-20,Active
+LRN009,Vikram Naidu,vikram.naidu@calibo.com,+91-9000000009,BAT002,Python Full Stack,2026-10-20,Active
+LRN010,Keerthi Nair,keerthi.nair@calibo.com,+91-9000000010,BAT002,Python Full Stack,2026-10-20,Active
+LRN011,Rohan Das,rohan.das@calibo.com,+91-9000000011,BAT002,Python Full Stack,2026-10-20,Active
+LRN012,Pooja Iyer,pooja.iyer@calibo.com,+91-9000000012,BAT002,Python Full Stack,2026-10-20,Active
+LRN013,Harsha Teja,harsha.teja@calibo.com,+91-9000000013,BAT003,Data Analytics,2026-10-20,Active
+LRN014,Nisha Reddy,nisha.reddy@calibo.com,+91-9000000014,BAT003,Data Analytics,2026-10-20,Active
+LRN015,Aditya Mishra,aditya.mishra@calibo.com,+91-9000000015,BAT003,Data Analytics,2026-10-20,Active
+LRN016,Sowmya Kiran,sowmya.kiran@calibo.com,+91-9000000016,BAT003,Data Analytics,2026-10-20,Active
+LRN017,Varun Gupta,varun.gupta@calibo.com,+91-9000000017,BAT003,Data Analytics,2026-10-20,Active
+LRN018,Madhavi Rao,madhavi.rao@calibo.com,+91-9000000018,BAT003,Data Analytics,2026-10-20,Active
+LRN019,Sanjay Babu,sanjay.babu@calibo.com,+91-9000000019,BAT004,Java Full Stack,2026-10-20,Active
+LRN020,Ishita Sen,ishita.sen@calibo.com,+91-9000000020,BAT004,Java Full Stack,2026-10-20,Active
+LRN021,Pranav Kumar,pranav.kumar@calibo.com,+91-9000000021,BAT004,Java Full Stack,2026-10-20,Active
+LRN022,Bhavana Devi,bhavana.devi@calibo.com,+91-9000000022,BAT004,Java Full Stack,2026-10-20,Active
+LRN023,Akash Reddy,akash.reddy@calibo.com,+91-9000000023,BAT004,Java Full Stack,2026-10-20,Active
+LRN024,Lavanya Shah,lavanya.shah@calibo.com,+91-9000000024,BAT004,Java Full Stack,2026-10-20,Active
+LRN025,Ishita Reddy,ishita.reddy@calibo.com,+91-9000000025,BAT001,Generative AI,2026-10-20,Active
+LRN026,Rohan Verma,rohan.verma@calibo.com,+91-9000000026,BAT001,Generative AI,2026-10-20,Active
+LRN027,Nisha Naidu,nisha.naidu@calibo.com,+91-9000000027,BAT001,Generative AI,2026-10-20,Active
+LRN028,Vikram Das,vikram.das@calibo.com,+91-9000000028,BAT001,Generative AI,2026-10-20,Active
+LRN029,Aditi Kapoor,aditi.kapoor@calibo.com,+91-9000000029,BAT001,Generative AI,2026-10-20,Active
+LRN030,Karthik Kumar,karthik.kumar@calibo.com,+91-9000000030,BAT001,Generative AI,2026-10-20,Active
+LRN031,Megha Patel,megha.patel@calibo.com,+91-9000000031,BAT002,Python Full Stack,2026-10-20,Active
+LRN032,Sanjay Gupta,sanjay.gupta@calibo.com,+91-9000000032,BAT002,Python Full Stack,2026-10-20,Active
+LRN033,Pooja Singh,pooja.singh@calibo.com,+91-9000000033,BAT002,Python Full Stack,2026-10-20,Active
+LRN034,Varun Mishra,varun.mishra@calibo.com,+91-9000000034,BAT002,Python Full Stack,2026-10-20,Active
+LRN035,Keerthi Rao,keerthi.rao@calibo.com,+91-9000000035,BAT002,Python Full Stack,2026-10-20,Active
+LRN036,Aditya Sharma,aditya.sharma@calibo.com,+91-9000000036,BAT002,Python Full Stack,2026-10-20,Active
+LRN037,Sravya Nair,sravya.nair@calibo.com,+91-9000000037,BAT003,Data Analytics,2026-10-20,Active
+LRN038,Nikhil Iyer,nikhil.iyer@calibo.com,+91-9000000038,BAT003,Data Analytics,2026-10-20,Active
+LRN039,Tanvi Joshi,tanvi.joshi@calibo.com,+91-9000000039,BAT003,Data Analytics,2026-10-20,Active
+LRN040,Harsha Chowdhury,harsha.chowdhury@calibo.com,+91-9000000040,BAT003,Data Analytics,2026-10-20,Active
+LRN041,Deepika Reddy,deepika.reddy@calibo.com,+91-9000000041,BAT003,Data Analytics,2026-10-20,Active
+LRN042,Rahul Verma,rahul.v.analytics@calibo.com,+91-9000000042,BAT003,Data Analytics,2026-10-20,Active
+LRN043,Mounika Naidu,mounika.naidu@calibo.com,+91-9000000043,BAT004,Java Full Stack,2026-10-20,Active
+LRN044,Arjun Das,arjun.das@calibo.com,+91-9000000044,BAT004,Java Full Stack,2026-10-20,Active
+LRN045,Bhavya Kapoor,bhavya.kapoor@calibo.com,+91-9000000045,BAT004,Java Full Stack,2026-10-20,Active
+LRN046,Tejas Kumar,tejas.kumar@calibo.com,+91-9000000046,BAT004,Java Full Stack,2026-10-20,Active
+LRN047,Anjali Patel,anjali.patel@calibo.com,+91-9000000047,BAT004,Java Full Stack,2026-10-20,Active
+LRN048,Praveen Gupta,praveen.gupta@calibo.com,+91-9000000048,BAT004,Java Full Stack,2026-10-20,Active
